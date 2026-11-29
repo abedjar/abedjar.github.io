@@ -292,11 +292,11 @@ groupName_mealplanner/
 
 ---
 
-### Live Demo — 10 minutes (strict)
+### Live Demo — 5-6 minutes (strict)
 
 Rehearse. Ten minutes includes everything. Structure your demo as follows:
 
-**Part 1 — Design (4 min)**
+**Part 1 — Design (2-3 min)**
 
 Before opening the browser, briefly explain:
 
@@ -306,7 +306,7 @@ Before opening the browser, briefly explain:
 - What reusable components you built and why you made them components
 - One interesting design decision your group made
 
-**Part 2 — App (6 min)**
+**Part 2 — App (3-4 min)**
 
 With both servers running, show:
 
@@ -315,7 +315,7 @@ With both servers running, show:
 - Plans — create a plan, fill part of the weekly grid, edit an entry (move it to another day or slot), try to add a duplicate (show it is rejected), delete a plan
 - Persistence proof — stop FastAPI, restart it, refresh Vue, show data is still there
 
-**Part 3 — Discussion (open)**
+**Part 3 — Discussion (20-25 min)**
 
 Each member answers at least one question. Questions may include explaining code, justifying a decision, or making a **live change**.
 
@@ -329,20 +329,6 @@ Every member should be able to explain any part of the project — including par
 
 ---
 
-### Marking Scheme
-
-| Component | Marks |
-|---|---|
-| Backend: FastAPI routes, `data.py`, persistence, CORS | 20 |
-| Many-to-many logic: entries, cascade delete, referential integrity, duplicate rule | 15 |
-| Dashboard: live cards, recent recipes, two custom components | 10 |
-| Recipes view: CRUD, API dropdowns and import, plan usage panel | 15 |
-| Plans view: CRUD, weekly grid, entry add / edit / remove | 15 |
-| Vue quality: components with props, `v-model`, loading and error states, plain CSS | 10 |
-| Demo and individual discussion | 15 |
-| **Total** | **100** |
-
----
 
 !!! danger "Zero marks if:"
     - The app does not run
